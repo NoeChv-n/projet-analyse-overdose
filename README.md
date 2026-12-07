@@ -12,13 +12,11 @@ Que nous apprennent les décès accidentels liés aux drogues enregistrés dans 
 4. Quels comtés comptent le plus de décès, en nombre et rapporté à leur population ?
 5. Les décès surviennent-ils majoritairement au domicile ou à l'hôpital ?
 
-Une analyse mensuelle (étape 07) complète ces questions.
-
 ## Sources des données
 
 - **Jeu de données principal** : *Accidental Drug Related Deaths 2012-2022*, publié sur Kaggle : https://www.kaggle.com/datasets/usmanlovescode/accidental-drug-related-deaths-2012-2022
   - Fichier : `Accidental_Drug_Related_Deaths_2012-2022.csv` (10 654 lignes, 48 colonnes)
-  - Date de téléchargement : [09/10/2026]
+  - Date de téléchargement : 09/10/2026
   - Licence : CC0: Public Domain
 - **Population des comtés** (utilisée pour la jointure de la Q4) : U.S. Census Bureau, recensement 2020, population par comté du Connecticut. Les 8 valeurs sont saisies à la main dans `03_analyse.ipynb` ; leur somme est contrôlée (3 605 944 habitants).
 
@@ -84,8 +82,6 @@ Le nombre de décès a été multiplié par 4 en 11 ans : 354 en 2012, 1 524 en 
 **Le domicile reste le premier lieu de décès** (52,8 %), devant l'hôpital (28,8 %), dont la part recule de 37,6 % à 23,7 % entre 2012 et 2022.
 
 **Associations de substances** : la plupart des substances du top 5 sont détectées ensemble à une fréquence proche de leur moyenne. L'écart le plus net est négatif (cocaïne et benzodiazépines, −12,2 points).
-
-**Rythme mensuel (étape 07)** : [à compléter après l'étape 07].
 
 ## Limites
 
